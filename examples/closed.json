@@ -1,0 +1,31 @@
+{
+  "start": "2027-03-03",
+  "weeks": 8,
+  "minutes": 60,
+  "budget": 2,
+  "slots": [
+    "11:00",
+    "12:00"
+  ],
+  "sites": [
+    {
+      "zone": "America/New_York",
+      "available": "08:00-18:00",
+      "preferred": "08:00-18:00",
+      "days": "12345"
+    },
+    {
+      "zone": "Europe/London",
+      "available": "06:00-24:00",
+      "preferred": "08:00-18:00",
+      "days": "12345"
+    },
+    {
+      "zone": "Australia/Melbourne",
+      "available": "06:00-24:00",
+      "preferred": "08:00-18:00",
+      "days": "12345"
+    }
+  ],
+  "blocks": []
+}

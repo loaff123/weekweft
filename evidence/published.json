@@ -1,0 +1,25 @@
+{
+  "version": "2026f",
+  "minimum": 0,
+  "gaps": [],
+  "budget": 0,
+  "selected": {
+    "counts": [
+      1,
+      0,
+      1
+    ],
+    "worst": 1,
+    "total": 2,
+    "minutes": 120,
+    "changes": 0,
+    "path": [
+      0
+    ]
+  },
+  "fixedWorst": 1,
+  "greedyWorst": 1,
+  "utc": [
+    "2025-03-31T07:00Z"
+  ]
+}

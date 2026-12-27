@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; worker-src 'self'; img-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>WeekWeft · Weekly meeting planner</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap spread">
+<div class="brand"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#143745"/><path d="M9 11v18m11-18v18m11-18v18" stroke="#66debc" stroke-width="4" stroke-linecap="round"/><path d="M6 16h28M6 24h28" stroke="#faf8f2" stroke-width="3" stroke-linecap="round"/></svg>WeekWeft</div>
+<div class="line"><span id="local" data-zh="浏览器本地运算 · 无日历访问">In your browser · No calendar access</span><button id="lang" lang="zh-CN">简体中文</button></div>
+</div></header>
+<main class="wrap">
+<div class="intro spread">
+<div><h1 data-zh="跨时区周会排期">Weekly meeting planner</h1>
+<p data-zh="在允许改时的次数内，减少负担最重地区的非偏好时段会议。">Share the burden of early and late calls across time zones.</p></div>
+<div class="line controls"><select id="example" aria-label="Example / 案例"></select><button id="import" data-zh="导入 JSON">Import JSON</button><input type="file" id="file" hidden accept=".json"></div>
+</div>
+<details class="panel" id="edit">
+<summary><span data-zh="编辑条件">Edit constraints</span><span id="brief"></span></summary>
+<div class="settings">
+<label><span data-zh="首周起始日（UTC）">First anchor date (UTC)</span><input id="start" type="date" min="2024-01-01" max="2029-12-31"></label>
+<label><span data-zh="周数">Weeks</span><input id="weeks" type="number" min="1" max="16"></label>
+<label><span data-zh="分钟数">Minutes</span><input id="duration" type="number" min="15" max="180"></label>
+<label><span data-zh="候选时间（UTC）">Candidate slots (UTC)</span><input id="slots" type="text" maxlength="100"></label>
+</div>
+<p data-zh="最多 8 个时段，按时间递增，用逗号分隔。2@07:00 表示起始日后第 2 天 07:00。可偏移 1 至 5 天。">Up to eight slots in increasing order, separated by commas. Use 2@07:00 for 07:00 two days after each anchor. Offsets 1–5 are allowed.</p>
+<div id="sites"></div><datalist id="zones"></datalist>
+<div class="spread"><button id="add" data-zh="＋ 添加地区">+ Add site</button>
+<button id="unblock" data-zh="清除全部排除项">Clear exclusions</button></div>
+<p data-zh="周一至周日为 1 至 7。逐分钟检查实际当地日期和允许时段。可跨午夜，结束时刻不计。偏好外任意一分钟均算一次。">1–7 mean Monday to Sunday. Availability applies to each minute on its local day. Windows may cross midnight and exclude the end. Even one minute outside preference counts.</p>
+<p data-zh="排除项按周次和 UTC 时段保存，修改起始日会让排除项随之移动。删除相关周次或时段前，请先清除排除项。">Exclusions follow week numbers and UTC slots when you move the anchor. Clear them before removing a blocked week or slot.</p>
+<div class="spread actions"><button id="reset" data-zh="还原案例">Reset case</button><button id="apply" class="primary" data-zh="计算排期">Calculate rotation</button></div>
+</details>
+<div role="status" id="status">Planning…</div>
+<div id="output" hidden>
+<div id="story"></div>
+<div class="summary">
+<section id="hero">
+<div class="eyebrow" data-zh="单个地区最多受影响次数">MOST OFF-HOURS MEETINGS AT ONE SITE</div>
+<div id="score" aria-live="polite"></div>
+<div id="compare"></div><div id="detail"></div><div id="delta"></div>
+</section>
+<section class="panel frontier">
+<div class="spread"><label for="budget" data-zh="允许改时次数">Allowed slot changes</label><output for="budget" id="budgetValue"></output></div>
+<input type="range" id="budget" min="0" step="1">
+<div id="bars"></div>
+<p data-zh="柱高表示每种改时上限下的最坏次数，越低越好。横线表示无解。">Bars show the best worst-site count at each limit. Lower is better. A dash means infeasible.</p>
+</section>
+</div>
+<section class="panel schedule" id="rotation">
+<div class="spread"><h2 data-zh="每周当地时间">Local start times</h2>
+<div class="line legend"><span class="swatch good" data-zh="偏好内">Preferred</span><span class="swatch off" data-zh="偏好外">Off hours</span></div></div>
+<p data-zh="选择日期查看该周所有时段。星期为当地时间。左右滑动可查看更多日期。">Choose a date to inspect all its options. Weekdays are local. Scroll sideways for more dates.</p>
+<div class="scroll" id="tableBox" tabindex="0" role="region" aria-label="Local starts / 当地开始时间"><table id="rotationTable"></table></div>
+</section>
+<section class="panel inspect">
+<div class="spread"><h2 data-zh="逐周检查">Inspect a week</h2>
+<div class="line"><button id="prev" aria-label="Previous week / 上周">←</button><select id="week" aria-label="Week / 周次"></select><button id="next" aria-label="Next week / 下周">→</button></div></div>
+<p data-zh="排除某个时段后会重算全部周次。点开行可查看起止、偏移量和不满足条件的分钟数。">Exclude a slot to replan the whole series. Expand a row for local dates, offsets and missed minutes.</p>
+<div id="candidates"></div>
+</section>
+<section class="panel downloads"><h2 data-zh="保存与复核">Save and verify</h2>
+<p data-zh="仅下载文件，不会发送邀请。日历草稿为独立暂定事件。再次导入可能造成重复。">Downloads only. No invitations are sent. The calendar draft contains separate tentative events. Importing twice can create duplicates.</p>
+<div class="line"><button id="ics" class="primary" data-zh="日历草稿 ICS">Calendar draft · ICS</button>
+<button id="input" data-zh="输入 JSON">Input JSON</button><button id="times" data-zh="全部时间 CSV">All times CSV</button>
+<button id="budgets" data-zh="预算 CSV">Budgets CSV</button><button id="audit" data-zh="复核 JSON">Audit JSON</button></div>
+</section>
+</div>
+</main>
+<footer class="wrap spread"><p data-zh="时区数据 IANA 2026f · 实际排期前请复核最新时钟规则。">IANA 2026f · Check for clock rule changes before using a schedule.</p>
+<a href="https://github.com/loaff123/weekweft" data-zh="源码、依据与限制">Source, evidence and limits</a></footer>
+<script type="module" src="app.mjs"></script>
+</body></html>

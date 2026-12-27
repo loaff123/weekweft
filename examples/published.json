@@ -1,0 +1,30 @@
+{
+  "start": "2025-03-31",
+  "weeks": 1,
+  "minutes": 60,
+  "budget": 0,
+  "slots": [
+    "07:00"
+  ],
+  "sites": [
+    {
+      "zone": "Europe/London",
+      "available": "00:00-24:00",
+      "preferred": "09:00-18:00",
+      "days": "1234567"
+    },
+    {
+      "zone": "Asia/Tokyo",
+      "available": "00:00-24:00",
+      "preferred": "09:00-18:00",
+      "days": "1234567"
+    },
+    {
+      "zone": "Australia/Melbourne",
+      "available": "00:00-24:00",
+      "preferred": "09:00-18:00",
+      "days": "1234567"
+    }
+  ],
+  "blocks": []
+}

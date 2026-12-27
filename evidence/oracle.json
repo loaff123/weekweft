@@ -1,0 +1,34 @@
+{
+  "corruptions_rejected": 18,
+  "edge": {
+    "budgets": 36,
+    "cells": 64,
+    "infeasible_budgets": 4,
+    "lex_tie_budgets": 7,
+    "local_checks": 128,
+    "paths": 547,
+    "specs": 14,
+    "valid_paths": 538
+  },
+  "iana": "2026f",
+  "medium": {
+    "budgets": 40,
+    "cells": 138,
+    "lex_tie_budgets": 22,
+    "local_checks": 828,
+    "paths": 878582,
+    "specs": 4,
+    "valid_paths": 629412
+  },
+  "seed": 572031,
+  "seeded": {
+    "budgets": 1965,
+    "cells": 5940,
+    "infeasible_budgets": 463,
+    "lex_tie_budgets": 382,
+    "local_checks": 23777,
+    "paths": 211647,
+    "specs": 540,
+    "valid_paths": 74076
+  }
+}

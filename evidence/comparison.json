@@ -1,0 +1,10206 @@
+{
+  "seed": 172911,
+  "counts": {
+    "total": 100,
+    "feasible": 93,
+    "greedyBetter": 0,
+    "greedyWorstTies": 51,
+    "greedyMore": 42,
+    "fixedFeasible": 89,
+    "fixedMore": 50,
+    "fixedWorstTies": 39,
+    "minimaxMoreMinutesThanGreedy": 15
+  },
+  "panels": [
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 8,
+        "minutes": 60,
+        "budget": 2,
+        "slots": [
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          },
+          {
+            "zone": "Europe/London",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 4,
+            "slot": "20:00"
+          },
+          {
+            "week": 4,
+            "slot": "21:00"
+          },
+          {
+            "week": 4,
+            "slot": "22:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          1,
+          4,
+          4
+        ],
+        "worst": 4,
+        "total": 9,
+        "minutes": 540,
+        "changes": 2,
+        "path": [
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      "greedy": {
+        "counts": [
+          1,
+          1,
+          7
+        ],
+        "worst": 7,
+        "total": 9,
+        "minutes": 540,
+        "changes": 2,
+        "path": [
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "fixed": {
+        "counts": [
+          2,
+          0,
+          8
+        ],
+        "worst": 8,
+        "total": 10,
+        "minutes": 600,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2025-03-31",
+        "weeks": 1,
+        "minutes": 60,
+        "budget": 0,
+        "slots": [
+          "07:00"
+        ],
+        "sites": [
+          {
+            "zone": "Europe/London",
+            "available": "00:00-24:00",
+            "preferred": "09:00-18:00",
+            "days": "1234567"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "available": "00:00-24:00",
+            "preferred": "09:00-18:00",
+            "days": "1234567"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "available": "00:00-24:00",
+            "preferred": "09:00-18:00",
+            "days": "1234567"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          1,
+          0,
+          1
+        ],
+        "worst": 1,
+        "total": 2,
+        "minutes": 120,
+        "changes": 0,
+        "path": [
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          1,
+          0,
+          1
+        ],
+        "worst": 1,
+        "total": 2,
+        "minutes": 120,
+        "changes": 0,
+        "path": [
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          1,
+          0,
+          1
+        ],
+        "worst": 1,
+        "total": 2,
+        "minutes": 120,
+        "changes": 0,
+        "path": [
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-01",
+        "weeks": 8,
+        "minutes": 60,
+        "budget": 2,
+        "slots": [
+          "07:00",
+          "2@00:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "available": "00:00-24:00",
+            "preferred": "09:00-18:00",
+            "days": "1234567"
+          },
+          {
+            "zone": "Europe/London",
+            "available": "00:00-24:00",
+            "preferred": "07:00-18:00",
+            "days": "1234567"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "available": "00:00-24:00",
+            "preferred": "09:00-18:00",
+            "days": "1234567"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          4,
+          4,
+          0
+        ],
+        "worst": 4,
+        "total": 8,
+        "minutes": 480,
+        "changes": 1,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          6,
+          2,
+          0
+        ],
+        "worst": 6,
+        "total": 8,
+        "minutes": 480,
+        "changes": 2,
+        "path": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          8,
+          0,
+          0
+        ],
+        "worst": 8,
+        "total": 8,
+        "minutes": 480,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 8,
+        "minutes": 60,
+        "budget": 1,
+        "slots": [
+          "11:00",
+          "21:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          },
+          {
+            "zone": "Europe/London",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "11:00"
+          },
+          {
+            "week": 5,
+            "slot": "21:00"
+          },
+          {
+            "week": 7,
+            "slot": "11:00"
+          }
+        ]
+      },
+      "exact": null,
+      "greedy": null,
+      "fixed": null
+    },
+    {
+      "spec": {
+        "start": "2026-10-25",
+        "weeks": 3,
+        "minutes": 90,
+        "budget": 1,
+        "slots": [
+          "05:30",
+          "06:30"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "available": "00:00-03:00",
+            "preferred": "01:00-02:00",
+            "days": "7"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "available": "00:00-24:00",
+            "preferred": "09:00-18:00",
+            "days": "1234567"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          2,
+          0
+        ],
+        "worst": 2,
+        "total": 2,
+        "minutes": 90,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          2,
+          0
+        ],
+        "worst": 2,
+        "total": 2,
+        "minutes": 90,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          2,
+          0
+        ],
+        "worst": 2,
+        "total": 2,
+        "minutes": 90,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 8,
+        "minutes": 60,
+        "budget": 2,
+        "slots": [
+          "11:00",
+          "12:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "available": "08:00-18:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          },
+          {
+            "zone": "Europe/London",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": null,
+      "greedy": null,
+      "fixed": null
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 6,
+        "minutes": 45,
+        "budget": 2,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          3,
+          6,
+          0
+        ],
+        "worst": 6,
+        "total": 9,
+        "minutes": 360,
+        "changes": 0,
+        "path": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "counts": [
+          3,
+          6,
+          0
+        ],
+        "worst": 6,
+        "total": 9,
+        "minutes": 360,
+        "changes": 0,
+        "path": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "fixed": {
+        "counts": [
+          3,
+          6,
+          0
+        ],
+        "worst": 6,
+        "total": 9,
+        "minutes": 360,
+        "changes": 0,
+        "path": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 9,
+        "minutes": 90,
+        "budget": 1,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "13:00"
+          },
+          {
+            "week": 6,
+            "slot": "20:00"
+          },
+          {
+            "week": 7,
+            "slot": "13:00"
+          },
+          {
+            "week": 9,
+            "slot": "09:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          5,
+          5,
+          4,
+          4
+        ],
+        "worst": 5,
+        "total": 18,
+        "minutes": 1620,
+        "changes": 1,
+        "path": [
+          4,
+          4,
+          4,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          9,
+          2,
+          5,
+          7
+        ],
+        "worst": 9,
+        "total": 23,
+        "minutes": 1710,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "fixed": {
+        "counts": [
+          9,
+          9,
+          4,
+          0
+        ],
+        "worst": 9,
+        "total": 22,
+        "minutes": 1740,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 7,
+        "minutes": 90,
+        "budget": 1,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "11:00"
+          },
+          {
+            "week": 3,
+            "slot": "21:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          7,
+          7,
+          0,
+          5
+        ],
+        "worst": 7,
+        "total": 19,
+        "minutes": 1140,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          7,
+          7,
+          0,
+          5
+        ],
+        "worst": 7,
+        "total": 19,
+        "minutes": 1140,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          7,
+          7,
+          0,
+          5
+        ],
+        "worst": 7,
+        "total": 19,
+        "minutes": 1140,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 8,
+        "minutes": 90,
+        "budget": 1,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2028-03-01",
+        "weeks": 5,
+        "minutes": 30,
+        "budget": 1,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 5,
+            "slot": "06:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          5,
+          5
+        ],
+        "worst": 5,
+        "total": 10,
+        "minutes": 300,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          5,
+          5
+        ],
+        "worst": 5,
+        "total": 10,
+        "minutes": 300,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          5,
+          5
+        ],
+        "worst": 5,
+        "total": 10,
+        "minutes": 300,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 9,
+        "minutes": 45,
+        "budget": 3,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 4,
+            "slot": "00:00"
+          },
+          {
+            "week": 6,
+            "slot": "2@16:00"
+          },
+          {
+            "week": 8,
+            "slot": "14:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          4,
+          4,
+          5
+        ],
+        "worst": 5,
+        "total": 13,
+        "minutes": 585,
+        "changes": 1,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          6,
+          6,
+          3
+        ],
+        "worst": 6,
+        "total": 15,
+        "minutes": 675,
+        "changes": 3,
+        "path": [
+          2,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          9,
+          9,
+          5
+        ],
+        "worst": 9,
+        "total": 23,
+        "minutes": 1035,
+        "changes": 0,
+        "path": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 7,
+        "minutes": 30,
+        "budget": 1,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          7,
+          7
+        ],
+        "worst": 7,
+        "total": 14,
+        "minutes": 420,
+        "changes": 0,
+        "path": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          7,
+          7
+        ],
+        "worst": 7,
+        "total": 14,
+        "minutes": 420,
+        "changes": 0,
+        "path": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          7,
+          7
+        ],
+        "worst": 7,
+        "total": 14,
+        "minutes": 420,
+        "changes": 0,
+        "path": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 9,
+        "minutes": 90,
+        "budget": 3,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 5,
+            "slot": "15:30"
+          },
+          {
+            "week": 9,
+            "slot": "01:30"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          6,
+          3,
+          6,
+          6
+        ],
+        "worst": 6,
+        "total": 21,
+        "minutes": 1665,
+        "changes": 2,
+        "path": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          1,
+          0,
+          8,
+          9
+        ],
+        "worst": 9,
+        "total": 18,
+        "minutes": 1020,
+        "changes": 1,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "fixed": {
+        "counts": [
+          9,
+          0,
+          0,
+          9
+        ],
+        "worst": 9,
+        "total": 18,
+        "minutes": 1620,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2028-03-01",
+        "weeks": 5,
+        "minutes": 90,
+        "budget": 1,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "20:00"
+          },
+          {
+            "week": 2,
+            "slot": "13:00"
+          },
+          {
+            "week": 3,
+            "slot": "09:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          2,
+          0,
+          0
+        ],
+        "worst": 2,
+        "total": 2,
+        "minutes": 180,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          4,
+          4
+        ],
+        "worst": 4,
+        "total": 8,
+        "minutes": 720,
+        "changes": 1,
+        "path": [
+          2,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          5,
+          5
+        ],
+        "worst": 5,
+        "total": 10,
+        "minutes": 900,
+        "changes": 0,
+        "path": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2028-03-01",
+        "weeks": 8,
+        "minutes": 45,
+        "budget": 1,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "worst": 4,
+        "total": 16,
+        "minutes": 720,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          7,
+          7,
+          7,
+          1
+        ],
+        "worst": 7,
+        "total": 22,
+        "minutes": 990,
+        "changes": 1,
+        "path": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "worst": 8,
+        "total": 8,
+        "minutes": 360,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 5,
+        "minutes": 60,
+        "budget": 1,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 3,
+            "slot": "13:00"
+          },
+          {
+            "week": 4,
+            "slot": "09:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          1,
+          1,
+          4
+        ],
+        "worst": 4,
+        "total": 6,
+        "minutes": 330,
+        "changes": 1,
+        "path": [
+          0,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          5
+        ],
+        "worst": 5,
+        "total": 5,
+        "minutes": 300,
+        "changes": 0,
+        "path": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          5
+        ],
+        "worst": 5,
+        "total": 5,
+        "minutes": 300,
+        "changes": 0,
+        "path": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 9,
+        "minutes": 90,
+        "budget": 2,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "20:00"
+          },
+          {
+            "week": 4,
+            "slot": "16:00"
+          },
+          {
+            "week": 5,
+            "slot": "09:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          4,
+          4,
+          5,
+          5
+        ],
+        "worst": 5,
+        "total": 18,
+        "minutes": 1620,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "counts": [
+          7,
+          4,
+          2,
+          8
+        ],
+        "worst": 8,
+        "total": 21,
+        "minutes": 1710,
+        "changes": 2,
+        "path": [
+          1,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          9,
+          3,
+          0,
+          9
+        ],
+        "worst": 9,
+        "total": 21,
+        "minutes": 1710,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 6,
+        "minutes": 30,
+        "budget": 3,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          6,
+          0,
+          0,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 360,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          6,
+          0,
+          0,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 360,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          6,
+          0,
+          0,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 360,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 8,
+        "minutes": 30,
+        "budget": 1,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "16:00"
+          },
+          {
+            "week": 2,
+            "slot": "06:00"
+          },
+          {
+            "week": 5,
+            "slot": "09:00"
+          },
+          {
+            "week": 7,
+            "slot": "20:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 5,
+        "minutes": 30,
+        "budget": 2,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "2@16:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          2,
+          2,
+          2,
+          3
+        ],
+        "worst": 3,
+        "total": 9,
+        "minutes": 270,
+        "changes": 1,
+        "path": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          1,
+          1,
+          1,
+          4
+        ],
+        "worst": 4,
+        "total": 7,
+        "minutes": 210,
+        "changes": 2,
+        "path": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "worst": 5,
+        "total": 5,
+        "minutes": 150,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 9,
+        "minutes": 45,
+        "budget": 3,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          5,
+          0,
+          4
+        ],
+        "worst": 5,
+        "total": 9,
+        "minutes": 405,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          3,
+          0,
+          6
+        ],
+        "worst": 6,
+        "total": 9,
+        "minutes": 405,
+        "changes": 3,
+        "path": [
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          9
+        ],
+        "worst": 9,
+        "total": 9,
+        "minutes": 405,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 5,
+        "minutes": 30,
+        "budget": 2,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "15:30"
+          }
+        ]
+      },
+      "exact": null,
+      "greedy": null,
+      "fixed": null
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 5,
+        "minutes": 45,
+        "budget": 3,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "12:00"
+          },
+          {
+            "week": 2,
+            "slot": "07:00"
+          },
+          {
+            "week": 3,
+            "slot": "11:00"
+          },
+          {
+            "week": 5,
+            "slot": "20:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          4,
+          4,
+          1,
+          2
+        ],
+        "worst": 4,
+        "total": 11,
+        "minutes": 480,
+        "changes": 2,
+        "path": [
+          0,
+          2,
+          2,
+          2,
+          5
+        ]
+      },
+      "greedy": {
+        "counts": [
+          4,
+          2,
+          1,
+          4
+        ],
+        "worst": 4,
+        "total": 11,
+        "minutes": 480,
+        "changes": 3,
+        "path": [
+          0,
+          1,
+          5,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          5,
+          5,
+          5
+        ],
+        "worst": 5,
+        "total": 15,
+        "minutes": 600,
+        "changes": 0,
+        "path": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 5,
+        "minutes": 45,
+        "budget": 3,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2028-03-01",
+        "weeks": 7,
+        "minutes": 90,
+        "budget": 2,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 6,
+            "slot": "00:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 7,
+        "minutes": 630,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 7,
+        "minutes": 630,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 7,
+        "minutes": 630,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 6,
+        "minutes": 30,
+        "budget": 3,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "20:00"
+          },
+          {
+            "week": 4,
+            "slot": "06:00"
+          }
+        ]
+      },
+      "exact": null,
+      "greedy": null,
+      "fixed": null
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 8,
+        "minutes": 90,
+        "budget": 1,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          4,
+          4,
+          0,
+          4
+        ],
+        "worst": 4,
+        "total": 12,
+        "minutes": 1080,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "greedy": {
+        "counts": [
+          2,
+          0,
+          0,
+          8
+        ],
+        "worst": 8,
+        "total": 10,
+        "minutes": 840,
+        "changes": 1,
+        "path": [
+          2,
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          2,
+          8
+        ],
+        "worst": 8,
+        "total": 10,
+        "minutes": 840,
+        "changes": 0,
+        "path": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 8,
+        "minutes": 60,
+        "budget": 2,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 6,
+            "slot": "2@06:00"
+          },
+          {
+            "week": 7,
+            "slot": "14:00"
+          },
+          {
+            "week": 8,
+            "slot": "07:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          4,
+          0,
+          4,
+          4
+        ],
+        "worst": 4,
+        "total": 12,
+        "minutes": 720,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          1,
+          0,
+          7,
+          7
+        ],
+        "worst": 7,
+        "total": 15,
+        "minutes": 900,
+        "changes": 1,
+        "path": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          8,
+          8
+        ],
+        "worst": 8,
+        "total": 16,
+        "minutes": 960,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 5,
+        "minutes": 60,
+        "budget": 2,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "2@06:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 8,
+        "minutes": 30,
+        "budget": 2,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "worst": 8,
+        "total": 32,
+        "minutes": 960,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "worst": 8,
+        "total": 32,
+        "minutes": 960,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "worst": 8,
+        "total": 32,
+        "minutes": 960,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 5,
+        "minutes": 60,
+        "budget": 2,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "20:00"
+          },
+          {
+            "week": 3,
+            "slot": "16:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          5
+        ],
+        "worst": 5,
+        "total": 5,
+        "minutes": 300,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          5
+        ],
+        "worst": 5,
+        "total": 5,
+        "minutes": 300,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          5
+        ],
+        "worst": 5,
+        "total": 5,
+        "minutes": 300,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 6,
+        "minutes": 30,
+        "budget": 2,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "06:00"
+          },
+          {
+            "week": 4,
+            "slot": "06:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          3,
+          3,
+          1,
+          3
+        ],
+        "worst": 3,
+        "total": 10,
+        "minutes": 300,
+        "changes": 2,
+        "path": [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          1,
+          1,
+          3,
+          5
+        ],
+        "worst": 5,
+        "total": 10,
+        "minutes": 300,
+        "changes": 2,
+        "path": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          2,
+          6
+        ],
+        "worst": 6,
+        "total": 8,
+        "minutes": 240,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 6,
+        "minutes": 30,
+        "budget": 2,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          4,
+          2,
+          4,
+          4
+        ],
+        "worst": 4,
+        "total": 14,
+        "minutes": 390,
+        "changes": 2,
+        "path": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          6,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 270,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          6,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 270,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 8,
+        "minutes": 30,
+        "budget": 1,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "14:00"
+          },
+          {
+            "week": 4,
+            "slot": "14:00"
+          },
+          {
+            "week": 6,
+            "slot": "00:00"
+          },
+          {
+            "week": 8,
+            "slot": "2@06:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          0,
+          4,
+          2
+        ],
+        "worst": 4,
+        "total": 6,
+        "minutes": 180,
+        "changes": 1,
+        "path": [
+          4,
+          4,
+          4,
+          4,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          4,
+          2
+        ],
+        "worst": 4,
+        "total": 6,
+        "minutes": 180,
+        "changes": 1,
+        "path": [
+          4,
+          4,
+          4,
+          4,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          8,
+          2
+        ],
+        "worst": 8,
+        "total": 10,
+        "minutes": 300,
+        "changes": 0,
+        "path": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 9,
+        "minutes": 45,
+        "budget": 1,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "20:00"
+          },
+          {
+            "week": 3,
+            "slot": "22:00"
+          },
+          {
+            "week": 5,
+            "slot": "21:00"
+          },
+          {
+            "week": 8,
+            "slot": "11:00"
+          },
+          {
+            "week": 9,
+            "slot": "22:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          4,
+          4,
+          4,
+          5
+        ],
+        "worst": 5,
+        "total": 17,
+        "minutes": 765,
+        "changes": 1,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "counts": [
+          7,
+          7,
+          7,
+          2
+        ],
+        "worst": 7,
+        "total": 23,
+        "minutes": 1035,
+        "changes": 1,
+        "path": [
+          0,
+          0,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0,
+          9
+        ],
+        "worst": 9,
+        "total": 9,
+        "minutes": 405,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 9,
+        "minutes": 60,
+        "budget": 3,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          4,
+          4,
+          5
+        ],
+        "worst": 5,
+        "total": 13,
+        "minutes": 780,
+        "changes": 1,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          7,
+          7,
+          2
+        ],
+        "worst": 7,
+        "total": 16,
+        "minutes": 960,
+        "changes": 3,
+        "path": [
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          3,
+          0,
+          9
+        ],
+        "worst": 9,
+        "total": 12,
+        "minutes": 720,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 9,
+        "minutes": 30,
+        "budget": 3,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "20:00"
+          },
+          {
+            "week": 4,
+            "slot": "09:00"
+          },
+          {
+            "week": 5,
+            "slot": "16:00"
+          },
+          {
+            "week": 6,
+            "slot": "16:00"
+          },
+          {
+            "week": 8,
+            "slot": "16:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          5,
+          2,
+          3,
+          4
+        ],
+        "worst": 5,
+        "total": 14,
+        "minutes": 420,
+        "changes": 2,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          4,
+          4,
+          4,
+          3
+        ]
+      },
+      "greedy": {
+        "counts": [
+          3,
+          2,
+          5,
+          6
+        ],
+        "worst": 6,
+        "total": 16,
+        "minutes": 480,
+        "changes": 3,
+        "path": [
+          2,
+          3,
+          3,
+          2,
+          2,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "fixed": {
+        "counts": [
+          9,
+          6,
+          0,
+          0
+        ],
+        "worst": 9,
+        "total": 15,
+        "minutes": 450,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2028-03-01",
+        "weeks": 7,
+        "minutes": 90,
+        "budget": 1,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "12:00"
+          },
+          {
+            "week": 5,
+            "slot": "11:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          7,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 14,
+        "minutes": 1170,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          7,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 14,
+        "minutes": 1170,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          7,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 14,
+        "minutes": 1170,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2028-03-01",
+        "weeks": 7,
+        "minutes": 45,
+        "budget": 1,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          3,
+          4,
+          0
+        ],
+        "worst": 4,
+        "total": 7,
+        "minutes": 315,
+        "changes": 1,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          6,
+          1,
+          3
+        ],
+        "worst": 6,
+        "total": 10,
+        "minutes": 405,
+        "changes": 1,
+        "path": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          7,
+          0
+        ],
+        "worst": 7,
+        "total": 7,
+        "minutes": 315,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2028-03-01",
+        "weeks": 5,
+        "minutes": 60,
+        "budget": 3,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 3,
+            "slot": "01:30"
+          },
+          {
+            "week": 4,
+            "slot": "20:45"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          2,
+          2,
+          2,
+          3
+        ],
+        "worst": 3,
+        "total": 9,
+        "minutes": 540,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          3,
+          3,
+          3,
+          2
+        ],
+        "worst": 3,
+        "total": 11,
+        "minutes": 660,
+        "changes": 3,
+        "path": [
+          1,
+          2,
+          1,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "worst": 5,
+        "total": 5,
+        "minutes": 300,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 7,
+        "minutes": 30,
+        "budget": 2,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 4,
+            "slot": "22:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          4,
+          4,
+          3
+        ],
+        "worst": 4,
+        "total": 11,
+        "minutes": 330,
+        "changes": 1,
+        "path": [
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          5,
+          4,
+          2
+        ],
+        "worst": 5,
+        "total": 11,
+        "minutes": 330,
+        "changes": 2,
+        "path": [
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          4,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 11,
+        "minutes": 330,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 6,
+        "minutes": 30,
+        "budget": 3,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          6,
+          0,
+          5,
+          6
+        ],
+        "worst": 6,
+        "total": 17,
+        "minutes": 510,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          6,
+          0,
+          5,
+          6
+        ],
+        "worst": 6,
+        "total": 17,
+        "minutes": 510,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          6,
+          0,
+          5,
+          6
+        ],
+        "worst": 6,
+        "total": 17,
+        "minutes": 510,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 5,
+        "minutes": 45,
+        "budget": 3,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "20:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          4,
+          4,
+          1,
+          2
+        ],
+        "worst": 4,
+        "total": 11,
+        "minutes": 480,
+        "changes": 2,
+        "path": [
+          1,
+          1,
+          1,
+          4,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          5,
+          0,
+          0,
+          5
+        ],
+        "worst": 5,
+        "total": 10,
+        "minutes": 435,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          5,
+          0,
+          0,
+          5
+        ],
+        "worst": 5,
+        "total": 10,
+        "minutes": 435,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 5,
+        "minutes": 45,
+        "budget": 3,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 4,
+            "slot": "2@06:00"
+          },
+          {
+            "week": 5,
+            "slot": "14:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          2,
+          3,
+          0
+        ],
+        "worst": 3,
+        "total": 5,
+        "minutes": 135,
+        "changes": 1,
+        "path": [
+          2,
+          2,
+          2,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          3,
+          2,
+          0
+        ],
+        "worst": 3,
+        "total": 5,
+        "minutes": 165,
+        "changes": 3,
+        "path": [
+          2,
+          1,
+          2,
+          1,
+          1
+        ]
+      },
+      "fixed": {
+        "counts": [
+          5,
+          0,
+          0
+        ],
+        "worst": 5,
+        "total": 5,
+        "minutes": 225,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 8,
+        "minutes": 30,
+        "budget": 1,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "worst": 4,
+        "total": 16,
+        "minutes": 480,
+        "changes": 1,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "counts": [
+          7,
+          7,
+          7,
+          1
+        ],
+        "worst": 7,
+        "total": 22,
+        "minutes": 660,
+        "changes": 1,
+        "path": [
+          0,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "worst": 8,
+        "total": 8,
+        "minutes": 240,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2028-03-01",
+        "weeks": 6,
+        "minutes": 60,
+        "budget": 3,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "16:00"
+          },
+          {
+            "week": 5,
+            "slot": "06:00"
+          },
+          {
+            "week": 6,
+            "slot": "13:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          0,
+          6,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 720,
+        "changes": 0,
+        "path": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          6,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 720,
+        "changes": 0,
+        "path": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          6,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 720,
+        "changes": 0,
+        "path": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 8,
+        "minutes": 30,
+        "budget": 3,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 3,
+            "slot": "07:00"
+          },
+          {
+            "week": 7,
+            "slot": "21:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "worst": 4,
+        "total": 16,
+        "minutes": 480,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "counts": [
+          3,
+          3,
+          5,
+          5
+        ],
+        "worst": 5,
+        "total": 16,
+        "minutes": 480,
+        "changes": 3,
+        "path": [
+          1,
+          3,
+          3,
+          1,
+          1,
+          3,
+          3,
+          3
+        ]
+      },
+      "fixed": {
+        "counts": [
+          8,
+          8,
+          0,
+          0
+        ],
+        "worst": 8,
+        "total": 16,
+        "minutes": 480,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 5,
+        "minutes": 45,
+        "budget": 2,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          3,
+          2,
+          2,
+          2
+        ],
+        "worst": 3,
+        "total": 9,
+        "minutes": 405,
+        "changes": 1,
+        "path": [
+          0,
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "counts": [
+          4,
+          1,
+          1,
+          1
+        ],
+        "worst": 4,
+        "total": 7,
+        "minutes": 315,
+        "changes": 2,
+        "path": [
+          0,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          5,
+          0,
+          0,
+          0
+        ],
+        "worst": 5,
+        "total": 5,
+        "minutes": 225,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 7,
+        "minutes": 90,
+        "budget": 3,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 5,
+            "slot": "20:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          3,
+          4,
+          0
+        ],
+        "worst": 4,
+        "total": 7,
+        "minutes": 390,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          5,
+          2,
+          0
+        ],
+        "worst": 5,
+        "total": 7,
+        "minutes": 510,
+        "changes": 3,
+        "path": [
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          7,
+          0
+        ],
+        "worst": 7,
+        "total": 7,
+        "minutes": 210,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 7,
+        "minutes": 90,
+        "budget": 2,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 3,
+            "slot": "09:00"
+          },
+          {
+            "week": 6,
+            "slot": "06:00"
+          },
+          {
+            "week": 7,
+            "slot": "09:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "worst": 7,
+        "total": 28,
+        "minutes": 2520,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "worst": 7,
+        "total": 28,
+        "minutes": 2520,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "worst": 7,
+        "total": 28,
+        "minutes": 2520,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 6,
+        "minutes": 45,
+        "budget": 1,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          3,
+          3,
+          3
+        ],
+        "worst": 3,
+        "total": 9,
+        "minutes": 405,
+        "changes": 1,
+        "path": [
+          2,
+          2,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          5,
+          5,
+          1
+        ],
+        "worst": 5,
+        "total": 11,
+        "minutes": 495,
+        "changes": 1,
+        "path": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          3,
+          0,
+          6
+        ],
+        "worst": 6,
+        "total": 9,
+        "minutes": 405,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 6,
+        "minutes": 90,
+        "budget": 2,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 5,
+            "slot": "06:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          4,
+          2,
+          4,
+          4
+        ],
+        "worst": 4,
+        "total": 14,
+        "minutes": 1260,
+        "changes": 2,
+        "path": [
+          1,
+          1,
+          2,
+          2,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "counts": [
+          6,
+          0,
+          0,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 1080,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          6,
+          0,
+          0,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 1080,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 9,
+        "minutes": 60,
+        "budget": 1,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "00:00"
+          },
+          {
+            "week": 2,
+            "slot": "14:00"
+          },
+          {
+            "week": 4,
+            "slot": "2@06:00"
+          },
+          {
+            "week": 7,
+            "slot": "14:00"
+          },
+          {
+            "week": 8,
+            "slot": "00:00"
+          },
+          {
+            "week": 9,
+            "slot": "00:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          9,
+          0,
+          0,
+          9
+        ],
+        "worst": 9,
+        "total": 18,
+        "minutes": 1080,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          9,
+          0,
+          0,
+          9
+        ],
+        "worst": 9,
+        "total": 18,
+        "minutes": 1080,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "fixed": {
+        "counts": [
+          9,
+          0,
+          0,
+          9
+        ],
+        "worst": 9,
+        "total": 18,
+        "minutes": 1080,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 6,
+        "minutes": 30,
+        "budget": 2,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          0,
+          6,
+          2
+        ],
+        "worst": 6,
+        "total": 8,
+        "minutes": 240,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          6,
+          2
+        ],
+        "worst": 6,
+        "total": 8,
+        "minutes": 240,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          6,
+          2
+        ],
+        "worst": 6,
+        "total": 8,
+        "minutes": 240,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2028-03-01",
+        "weeks": 7,
+        "minutes": 60,
+        "budget": 3,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 7,
+        "minutes": 420,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 7,
+        "minutes": 420,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 7,
+        "minutes": 420,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 6,
+        "minutes": 90,
+        "budget": 3,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "20:00"
+          },
+          {
+            "week": 6,
+            "slot": "21:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          6,
+          0,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 900,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          6,
+          0,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 900,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          6,
+          0,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 900,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 8,
+        "minutes": 45,
+        "budget": 2,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          4,
+          4,
+          5,
+          5
+        ],
+        "worst": 5,
+        "total": 18,
+        "minutes": 780,
+        "changes": 2,
+        "path": [
+          0,
+          0,
+          0,
+          1,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "counts": [
+          1,
+          1,
+          7,
+          7
+        ],
+        "worst": 7,
+        "total": 16,
+        "minutes": 720,
+        "changes": 1,
+        "path": [
+          0,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          8,
+          8
+        ],
+        "worst": 8,
+        "total": 16,
+        "minutes": 720,
+        "changes": 0,
+        "path": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 7,
+        "minutes": 60,
+        "budget": 1,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "15:30"
+          },
+          {
+            "week": 4,
+            "slot": "15:30"
+          },
+          {
+            "week": 5,
+            "slot": "15:30"
+          },
+          {
+            "week": 6,
+            "slot": "15:30"
+          },
+          {
+            "week": 7,
+            "slot": "01:30"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          7,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 14,
+        "minutes": 840,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          7,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 14,
+        "minutes": 840,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "fixed": {
+        "counts": [
+          7,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 14,
+        "minutes": 840,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 5,
+        "minutes": 60,
+        "budget": 1,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 4,
+            "slot": "21:00"
+          },
+          {
+            "week": 5,
+            "slot": "21:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 7,
+        "minutes": 60,
+        "budget": 1,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          3,
+          3,
+          3,
+          4
+        ],
+        "worst": 4,
+        "total": 13,
+        "minutes": 780,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          6,
+          6,
+          6,
+          1
+        ],
+        "worst": 6,
+        "total": 19,
+        "minutes": 1140,
+        "changes": 1,
+        "path": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 7,
+        "minutes": 420,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 6,
+        "minutes": 30,
+        "budget": 3,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "20:45"
+          },
+          {
+            "week": 6,
+            "slot": "20:45"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          3,
+          3,
+          3
+        ],
+        "worst": 3,
+        "total": 9,
+        "minutes": 270,
+        "changes": 1,
+        "path": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          4,
+          4,
+          2
+        ],
+        "worst": 4,
+        "total": 10,
+        "minutes": 300,
+        "changes": 3,
+        "path": [
+          2,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          6
+        ],
+        "worst": 6,
+        "total": 6,
+        "minutes": 180,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 7,
+        "minutes": 45,
+        "budget": 2,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 3,
+            "slot": "07:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          7,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 14,
+        "minutes": 630,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          7,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 14,
+        "minutes": 630,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          7,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 14,
+        "minutes": 630,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 7,
+        "minutes": 45,
+        "budget": 1,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          7,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 14,
+        "minutes": 630,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          7,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 14,
+        "minutes": 630,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          7,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 14,
+        "minutes": 630,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2028-03-01",
+        "weeks": 5,
+        "minutes": 90,
+        "budget": 3,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 5,
+            "slot": "11:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 7,
+        "minutes": 45,
+        "budget": 1,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 4,
+            "slot": "15:30"
+          },
+          {
+            "week": 6,
+            "slot": "20:45"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          3,
+          3,
+          3,
+          4
+        ],
+        "worst": 4,
+        "total": 13,
+        "minutes": 585,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          3,
+          3,
+          3,
+          4
+        ],
+        "worst": 4,
+        "total": 13,
+        "minutes": 585,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 7,
+        "minutes": 315,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 6,
+        "minutes": 45,
+        "budget": 1,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": null,
+      "greedy": null,
+      "fixed": null
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 7,
+        "minutes": 45,
+        "budget": 1,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 3,
+            "slot": "00:00"
+          },
+          {
+            "week": 5,
+            "slot": "00:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          3,
+          3,
+          4,
+          4
+        ],
+        "worst": 4,
+        "total": 14,
+        "minutes": 510,
+        "changes": 1,
+        "path": [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          6,
+          6,
+          1,
+          1
+        ],
+        "worst": 6,
+        "total": 14,
+        "minutes": 600,
+        "changes": 1,
+        "path": [
+          4,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          7,
+          7
+        ],
+        "worst": 7,
+        "total": 14,
+        "minutes": 510,
+        "changes": 0,
+        "path": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 6,
+        "minutes": 90,
+        "budget": 1,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "06:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          6,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 1080,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          6,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 1080,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          6,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 1080,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 9,
+        "minutes": 30,
+        "budget": 3,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 6,
+        "minutes": 45,
+        "budget": 2,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "12:00"
+          },
+          {
+            "week": 3,
+            "slot": "22:00"
+          },
+          {
+            "week": 5,
+            "slot": "07:00"
+          },
+          {
+            "week": 6,
+            "slot": "22:00"
+          }
+        ]
+      },
+      "exact": null,
+      "greedy": null,
+      "fixed": null
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 6,
+        "minutes": 60,
+        "budget": 2,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "12:00"
+          },
+          {
+            "week": 3,
+            "slot": "20:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          4,
+          4,
+          4
+        ],
+        "worst": 4,
+        "total": 12,
+        "minutes": 720,
+        "changes": 2,
+        "path": [
+          0,
+          0,
+          1,
+          1,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "counts": [
+          6,
+          6,
+          0
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 720,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          6,
+          6,
+          0
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 720,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2028-03-01",
+        "weeks": 6,
+        "minutes": 30,
+        "budget": 2,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "worst": 3,
+        "total": 12,
+        "minutes": 360,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          1,
+          3,
+          1,
+          5
+        ],
+        "worst": 5,
+        "total": 10,
+        "minutes": 300,
+        "changes": 2,
+        "path": [
+          2,
+          2,
+          2,
+          1,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          2,
+          0,
+          6
+        ],
+        "worst": 6,
+        "total": 8,
+        "minutes": 240,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 7,
+        "minutes": 45,
+        "budget": 1,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "14:00"
+          },
+          {
+            "week": 7,
+            "slot": "2@06:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          5,
+          0,
+          2,
+          5
+        ],
+        "worst": 5,
+        "total": 12,
+        "minutes": 495,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          1,
+          0,
+          6,
+          6
+        ],
+        "worst": 6,
+        "total": 13,
+        "minutes": 585,
+        "changes": 1,
+        "path": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          7,
+          0,
+          0,
+          5
+        ],
+        "worst": 7,
+        "total": 12,
+        "minutes": 465,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2028-03-01",
+        "weeks": 6,
+        "minutes": 30,
+        "budget": 1,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 6,
+            "slot": "07:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2028-03-01",
+        "weeks": 9,
+        "minutes": 45,
+        "budget": 1,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          0,
+          9
+        ],
+        "worst": 9,
+        "total": 9,
+        "minutes": 405,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          0,
+          9
+        ],
+        "worst": 9,
+        "total": 9,
+        "minutes": 405,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0,
+          9
+        ],
+        "worst": 9,
+        "total": 9,
+        "minutes": 405,
+        "changes": 0,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 6,
+        "minutes": 60,
+        "budget": 2,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          1,
+          1,
+          5
+        ],
+        "worst": 5,
+        "total": 7,
+        "minutes": 420,
+        "changes": 1,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          1,
+          1,
+          5
+        ],
+        "worst": 5,
+        "total": 7,
+        "minutes": 420,
+        "changes": 1,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          6
+        ],
+        "worst": 6,
+        "total": 6,
+        "minutes": 360,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 7,
+        "minutes": 30,
+        "budget": 1,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "20:45"
+          },
+          {
+            "week": 3,
+            "slot": "06:00"
+          },
+          {
+            "week": 6,
+            "slot": "01:30"
+          },
+          {
+            "week": 7,
+            "slot": "20:45"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          7,
+          6,
+          0,
+          5
+        ],
+        "worst": 7,
+        "total": 18,
+        "minutes": 540,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          7,
+          6,
+          0,
+          5
+        ],
+        "worst": 7,
+        "total": 18,
+        "minutes": 540,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          7,
+          4,
+          2,
+          7
+        ],
+        "worst": 7,
+        "total": 20,
+        "minutes": 600,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 5,
+        "minutes": 45,
+        "budget": 1,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          5,
+          0,
+          0,
+          3
+        ],
+        "worst": 5,
+        "total": 8,
+        "minutes": 315,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          5,
+          0,
+          0,
+          3
+        ],
+        "worst": 5,
+        "total": 8,
+        "minutes": 315,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          5,
+          0,
+          0,
+          3
+        ],
+        "worst": 5,
+        "total": 8,
+        "minutes": 315,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2028-03-01",
+        "weeks": 6,
+        "minutes": 60,
+        "budget": 2,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "01:30"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          3,
+          3,
+          3
+        ],
+        "worst": 3,
+        "total": 9,
+        "minutes": 540,
+        "changes": 1,
+        "path": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          1,
+          5,
+          1
+        ],
+        "worst": 5,
+        "total": 7,
+        "minutes": 420,
+        "changes": 2,
+        "path": [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          6,
+          0
+        ],
+        "worst": 6,
+        "total": 6,
+        "minutes": 360,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 7,
+        "minutes": 30,
+        "budget": 3,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "11:00"
+          },
+          {
+            "week": 6,
+            "slot": "21:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          3,
+          3,
+          3,
+          4
+        ],
+        "worst": 4,
+        "total": 13,
+        "minutes": 390,
+        "changes": 1,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "counts": [
+          5,
+          5,
+          5,
+          2
+        ],
+        "worst": 5,
+        "total": 17,
+        "minutes": 510,
+        "changes": 3,
+        "path": [
+          0,
+          3,
+          0,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0,
+          7
+        ],
+        "worst": 7,
+        "total": 7,
+        "minutes": 210,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2028-03-01",
+        "weeks": 8,
+        "minutes": 45,
+        "budget": 2,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          4,
+          4,
+          4
+        ],
+        "worst": 4,
+        "total": 12,
+        "minutes": 480,
+        "changes": 1,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          1,
+          1,
+          7
+        ],
+        "worst": 7,
+        "total": 9,
+        "minutes": 405,
+        "changes": 2,
+        "path": [
+          2,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          8
+        ],
+        "worst": 8,
+        "total": 8,
+        "minutes": 360,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 6,
+        "minutes": 90,
+        "budget": 2,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "00:00"
+          },
+          {
+            "week": 4,
+            "slot": "2@06:00"
+          },
+          {
+            "week": 6,
+            "slot": "00:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          4,
+          0,
+          2,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 900,
+        "changes": 1,
+        "path": [
+          4,
+          4,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          2,
+          0,
+          4,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 900,
+        "changes": 1,
+        "path": [
+          4,
+          4,
+          4,
+          4,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          6,
+          0,
+          0,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 960,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 6,
+        "minutes": 30,
+        "budget": 2,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 4,
+            "slot": "13:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          4,
+          4,
+          2,
+          4
+        ],
+        "worst": 4,
+        "total": 14,
+        "minutes": 420,
+        "changes": 2,
+        "path": [
+          0,
+          0,
+          1,
+          1,
+          4,
+          4
+        ]
+      },
+      "greedy": {
+        "counts": [
+          6,
+          0,
+          0,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 360,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          6,
+          0,
+          0,
+          6
+        ],
+        "worst": 6,
+        "total": 12,
+        "minutes": 360,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 9,
+        "minutes": 45,
+        "budget": 3,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 9,
+        "minutes": 45,
+        "budget": 2,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "15:30"
+          },
+          {
+            "week": 4,
+            "slot": "06:00"
+          },
+          {
+            "week": 5,
+            "slot": "15:30"
+          },
+          {
+            "week": 6,
+            "slot": "15:30"
+          },
+          {
+            "week": 7,
+            "slot": "20:45"
+          },
+          {
+            "week": 8,
+            "slot": "06:00"
+          },
+          {
+            "week": 9,
+            "slot": "15:30"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          3,
+          3,
+          6,
+          6
+        ],
+        "worst": 6,
+        "total": 18,
+        "minutes": 810,
+        "changes": 2,
+        "path": [
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          1,
+          1,
+          8,
+          8
+        ],
+        "worst": 8,
+        "total": 18,
+        "minutes": 810,
+        "changes": 2,
+        "path": [
+          1,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          9,
+          9
+        ],
+        "worst": 9,
+        "total": 18,
+        "minutes": 810,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 9,
+        "minutes": 30,
+        "budget": 2,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "07:00"
+          },
+          {
+            "week": 3,
+            "slot": "00:00"
+          }
+        ]
+      },
+      "exact": null,
+      "greedy": null,
+      "fixed": null
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 5,
+        "minutes": 90,
+        "budget": 3,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          5,
+          5
+        ],
+        "worst": 5,
+        "total": 10,
+        "minutes": 900,
+        "changes": 0,
+        "path": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          5,
+          5
+        ],
+        "worst": 5,
+        "total": 10,
+        "minutes": 900,
+        "changes": 0,
+        "path": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          5,
+          5
+        ],
+        "worst": 5,
+        "total": 10,
+        "minutes": 900,
+        "changes": 0,
+        "path": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 8,
+        "minutes": 30,
+        "budget": 2,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 6,
+            "slot": "09:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          6,
+          4,
+          2,
+          6
+        ],
+        "worst": 6,
+        "total": 18,
+        "minutes": 540,
+        "changes": 2,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          4,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          8,
+          0,
+          0,
+          8
+        ],
+        "worst": 8,
+        "total": 16,
+        "minutes": 480,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          8,
+          0,
+          0,
+          8
+        ],
+        "worst": 8,
+        "total": 16,
+        "minutes": 480,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 5,
+        "minutes": 90,
+        "budget": 2,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "20:00"
+          },
+          {
+            "week": 3,
+            "slot": "06:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "worst": 0,
+        "total": 0,
+        "minutes": 0,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2028-03-01",
+        "weeks": 5,
+        "minutes": 30,
+        "budget": 3,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          0,
+          0,
+          5,
+          5
+        ],
+        "worst": 5,
+        "total": 10,
+        "minutes": 300,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          0,
+          5,
+          5
+        ],
+        "worst": 5,
+        "total": 10,
+        "minutes": 300,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          5,
+          5
+        ],
+        "worst": 5,
+        "total": 10,
+        "minutes": 300,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2026-10-14",
+        "weeks": 9,
+        "minutes": 90,
+        "budget": 3,
+        "slots": [
+          "06:00",
+          "09:00",
+          "13:00",
+          "16:00",
+          "20:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/London",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "16:00"
+          },
+          {
+            "week": 2,
+            "slot": "20:00"
+          },
+          {
+            "week": 3,
+            "slot": "09:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          2,
+          7,
+          9
+        ],
+        "worst": 9,
+        "total": 18,
+        "minutes": 1140,
+        "changes": 1,
+        "path": [
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "counts": [
+          2,
+          7,
+          9
+        ],
+        "worst": 9,
+        "total": 18,
+        "minutes": 1140,
+        "changes": 1,
+        "path": [
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "fixed": {
+        "counts": [
+          9,
+          0,
+          9
+        ],
+        "worst": 9,
+        "total": 18,
+        "minutes": 1530,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 5,
+        "minutes": 90,
+        "budget": 3,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Los_Angeles",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Chicago",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Paris",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kolkata",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "2@06:00"
+          },
+          {
+            "week": 5,
+            "slot": "2@06:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          2,
+          2,
+          2,
+          3
+        ],
+        "worst": 3,
+        "total": 9,
+        "minutes": 780,
+        "changes": 1,
+        "path": [
+          4,
+          4,
+          4,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          3,
+          3,
+          3,
+          2
+        ],
+        "worst": 3,
+        "total": 11,
+        "minutes": 960,
+        "changes": 3,
+        "path": [
+          4,
+          1,
+          4,
+          1,
+          1
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          0,
+          1,
+          5
+        ],
+        "worst": 5,
+        "total": 6,
+        "minutes": 480,
+        "changes": 0,
+        "path": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 6,
+        "minutes": 45,
+        "budget": 3,
+        "slots": [
+          "07:00",
+          "11:00",
+          "12:00",
+          "20:00",
+          "21:00",
+          "22:00"
+        ],
+        "sites": [
+          {
+            "zone": "Pacific/Auckland",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Tokyo",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Europe/Lisbon",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": []
+      },
+      "exact": {
+        "counts": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "worst": 3,
+        "total": 12,
+        "minutes": 540,
+        "changes": 1,
+        "path": [
+          0,
+          0,
+          0,
+          3,
+          3,
+          3
+        ]
+      },
+      "greedy": {
+        "counts": [
+          2,
+          4,
+          4,
+          4
+        ],
+        "worst": 4,
+        "total": 14,
+        "minutes": 630,
+        "changes": 3,
+        "path": [
+          0,
+          3,
+          0,
+          3,
+          3,
+          3
+        ]
+      },
+      "fixed": {
+        "counts": [
+          6,
+          0,
+          0,
+          1
+        ],
+        "worst": 6,
+        "total": 7,
+        "minutes": 315,
+        "changes": 0,
+        "path": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 6,
+        "minutes": 30,
+        "budget": 2,
+        "slots": [
+          "00:00",
+          "07:00",
+          "14:00",
+          "2@06:00",
+          "2@16:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/Sao_Paulo",
+            "days": "12345",
+            "preferred": "10:00-19:00",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Africa/Nairobi",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "06:00-23:00"
+          },
+          {
+            "zone": "Europe/Berlin",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "06:00-23:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "2@06:00"
+          },
+          {
+            "week": 2,
+            "slot": "14:00"
+          },
+          {
+            "week": 6,
+            "slot": "00:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          0,
+          1,
+          0
+        ],
+        "worst": 1,
+        "total": 1,
+        "minutes": 30,
+        "changes": 2,
+        "path": [
+          2,
+          4,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "greedy": {
+        "counts": [
+          0,
+          1,
+          0
+        ],
+        "worst": 1,
+        "total": 1,
+        "minutes": 30,
+        "changes": 2,
+        "path": [
+          2,
+          4,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fixed": {
+        "counts": [
+          0,
+          6,
+          0
+        ],
+        "worst": 6,
+        "total": 6,
+        "minutes": 180,
+        "changes": 0,
+        "path": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-09-29",
+        "weeks": 7,
+        "minutes": 90,
+        "budget": 2,
+        "slots": [
+          "01:30",
+          "06:00",
+          "15:30",
+          "20:45"
+        ],
+        "sites": [
+          {
+            "zone": "Australia/Perth",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Shanghai",
+            "days": "12345",
+            "preferred": "09:00-17:00",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "Asia/Kathmandu",
+            "days": "12345",
+            "preferred": "08:00-17:30",
+            "available": "00:00-24:00"
+          },
+          {
+            "zone": "America/Vancouver",
+            "days": "12345",
+            "preferred": "07:30-18:30",
+            "available": "00:00-24:00"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "01:30"
+          },
+          {
+            "week": 3,
+            "slot": "06:00"
+          },
+          {
+            "week": 4,
+            "slot": "20:45"
+          },
+          {
+            "week": 6,
+            "slot": "20:45"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          3,
+          3,
+          3,
+          4
+        ],
+        "worst": 4,
+        "total": 13,
+        "minutes": 1170,
+        "changes": 1,
+        "path": [
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          1,
+          1,
+          6,
+          6
+        ],
+        "worst": 6,
+        "total": 14,
+        "minutes": 1035,
+        "changes": 2,
+        "path": [
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "counts": [
+          7,
+          7,
+          7,
+          0
+        ],
+        "worst": 7,
+        "total": 21,
+        "minutes": 1890,
+        "changes": 0,
+        "path": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 8,
+        "minutes": 30,
+        "budget": 2,
+        "slots": [
+          "11:00",
+          "21:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          },
+          {
+            "zone": "Europe/London",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 1,
+            "slot": "11:00"
+          },
+          {
+            "week": 3,
+            "slot": "21:00"
+          },
+          {
+            "week": 5,
+            "slot": "11:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          2,
+          6,
+          5
+        ],
+        "worst": 6,
+        "total": 13,
+        "minutes": 390,
+        "changes": 2,
+        "path": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          2,
+          6,
+          5
+        ],
+        "worst": 6,
+        "total": 13,
+        "minutes": 390,
+        "changes": 2,
+        "path": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "fixed": null
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 8,
+        "minutes": 45,
+        "budget": 2,
+        "slots": [
+          "11:00",
+          "21:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          },
+          {
+            "zone": "Europe/London",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 2,
+            "slot": "11:00"
+          },
+          {
+            "week": 4,
+            "slot": "21:00"
+          },
+          {
+            "week": 6,
+            "slot": "11:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          2,
+          6,
+          5
+        ],
+        "worst": 6,
+        "total": 13,
+        "minutes": 585,
+        "changes": 2,
+        "path": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          2,
+          6,
+          5
+        ],
+        "worst": 6,
+        "total": 13,
+        "minutes": 585,
+        "changes": 2,
+        "path": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "fixed": null
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 8,
+        "minutes": 60,
+        "budget": 2,
+        "slots": [
+          "11:00",
+          "21:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          },
+          {
+            "zone": "Europe/London",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 3,
+            "slot": "11:00"
+          },
+          {
+            "week": 5,
+            "slot": "21:00"
+          },
+          {
+            "week": 7,
+            "slot": "11:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          3,
+          5,
+          5
+        ],
+        "worst": 5,
+        "total": 13,
+        "minutes": 780,
+        "changes": 2,
+        "path": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          3,
+          5,
+          5
+        ],
+        "worst": 5,
+        "total": 13,
+        "minutes": 780,
+        "changes": 2,
+        "path": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "fixed": null
+    },
+    {
+      "spec": {
+        "start": "2027-03-03",
+        "weeks": 8,
+        "minutes": 75,
+        "budget": 2,
+        "slots": [
+          "11:00",
+          "21:00"
+        ],
+        "sites": [
+          {
+            "zone": "America/New_York",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          },
+          {
+            "zone": "Europe/London",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          },
+          {
+            "zone": "Australia/Melbourne",
+            "available": "06:00-24:00",
+            "preferred": "08:00-18:00",
+            "days": "12345"
+          }
+        ],
+        "blocks": [
+          {
+            "week": 4,
+            "slot": "11:00"
+          },
+          {
+            "week": 6,
+            "slot": "21:00"
+          },
+          {
+            "week": 8,
+            "slot": "11:00"
+          }
+        ]
+      },
+      "exact": {
+        "counts": [
+          6,
+          6,
+          3
+        ],
+        "worst": 6,
+        "total": 15,
+        "minutes": 840,
+        "changes": 2,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "greedy": {
+        "counts": [
+          6,
+          5,
+          4
+        ],
+        "worst": 6,
+        "total": 15,
+        "minutes": 885,
+        "changes": 2,
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "fixed": null
+    }
+  ]
+}
