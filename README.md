@@ -1,5 +1,7 @@
 # WeekWeft
 
+[Open the planner](https://loaff123.github.io/weekweft/) · [简体中文](#简体中文)
+
 In the eight-week example, the best fixed UTC slot gives Melbourne eight calls outside its preferred hours. Two changes bring the highest count down to four. A third change saves another hour across the three sites.
 
 WeekWeft plans a weekly meeting across time zones. Give it local availability, preferred hours and a shortlist of UTC slots. It finds the smallest possible burden on the worst-affected site for each limit on rescheduling. One minute outside preference counts as an affected meeting. Every minute must still be available.
